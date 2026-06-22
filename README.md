@@ -114,6 +114,18 @@ Source: Kaggle IPL Dataset
 
 ---
 
+## Dataset
+
+The IPL dataset was obtained from Kaggle.
+
+Due to GitHub file size limitations, the `deliveries.csv` file is not included in this repository.
+
+Dataset source:
+
+https://www.kaggle.com/datasets
+
+---
+
 ## 👩‍💻 Author
 
 Riya Dubey
